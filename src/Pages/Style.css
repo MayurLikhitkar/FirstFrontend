@@ -1,0 +1,338 @@
+/* ---------------------------------------Admin Login--------------------------------------- */
+.adminLogin {
+    height: 596px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form,
+.signup-form {
+    border: 1px solid grey;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.login-form button,
+.signup-form button {
+    background-color: #3DB14B;
+}
+
+/* -------------------------------------Universal Classes------------------------------------- */
+.page-style {
+    background-color: #fcfcfc;
+}
+
+.section-style {
+    padding: 20px 0;
+}
+
+.section-heading {
+    text-align: center;
+}
+
+.section-head {
+    padding: 12px 0;
+    /* display: inline-block; */
+    margin: 0;
+}
+
+.section-seprator {
+    background-color: #c2c2c2;
+    padding: 0;
+}
+
+/* -------------------------------------Header Section(Navbar1 & Navbar2)------------------------------------- */
+.home-navbar {
+    background-color: #f7f7f7;
+    border-top: 1px solid lightgrey;
+    border-bottom: 1px solid lightgrey;
+}
+
+.logo1 {
+    width: 230px;
+    height: 50px;
+}
+
+.nav-ul {
+    width: 100%;
+}
+
+.loginDropdown {
+    position: relative;
+    top: 53px;
+    min-width: 212px;
+}
+
+.search {
+    border: 2px solid #3DB14B;
+}
+
+.home-nav-link {
+    color: black !important;
+    font-size: 18px;
+}
+
+.home-nav-link:hover {
+    color: #3DB14B !important;
+}
+
+.sign-up-btn,
+.login-btn {
+    color: #3DB14B !important;
+    margin-left: 5px;
+    padding: 5px !important;
+    text-decoration: none;
+    border: 2px solid #3DB14B;
+    border-radius: 2px;
+}
+
+
+.nav-btn i {
+    margin-right: 8px;
+}
+
+/* --------------------------------------Footer Section-------------------------------------- */
+.footer {
+    border-top: 1px solid lightgrey;
+    border-bottom: 1px solid lightgrey;
+    background-color: #f7f7f7;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px 0;
+}
+
+.footer-para {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-para p {
+    margin: 0;
+    padding: 10px 0;
+}
+
+.footer-head {
+    color: #3DB14B;
+    margin-bottom: 20px;
+}
+
+.footer-ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-lists {
+    list-style: none;
+}
+
+.footer-links {
+    color: black;
+    text-decoration: none !important;
+}
+
+.footer-links:hover {
+    color: #3DB14B;
+}
+
+.footer-icon {
+    font-size: 15px;
+    color: #3DB14B;
+}
+
+.footer-contact-icons {
+    color: #3DB14B;
+    font-size: 17px;
+    padding-right: 10px;
+}
+
+.footer-social-icons {
+    color: #3DB14B;
+    font-size: 20px;
+    padding-right: 10px;
+}
+
+/* --------------------------------------Banner Section-------------------------------------- */
+/* .banner-section {
+    position: relative;
+} */
+
+/* .banner-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+} */
+
+.banner-section {
+    height: 590px;
+    justify-content: center;
+    background-image: url(../Images/Banner2.jpg);
+    background-size: cover;
+    align-items: center;
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.banner-section h1 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 60px;
+    color: #3DB14B;
+}
+
+.banner-section p {
+    text-align: center;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* --------------------------------Category Section-------------------------------- */
+/* .cat-section{} */
+.cat-card {
+    background-color: white;
+    text-align: center;
+    border: 2px solid #3DB14B;
+    border-radius: 5px;
+    padding: 20px 0;
+}
+
+.cat-links {
+    /* white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; */
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+    color: #000;
+}
+
+.cat-links:hover {
+    cursor: pointer;
+    text-decoration: none;
+    color: #3DB14B;
+}
+
+/* ----------------------------Latest Jobs & Category Jobs, View Job & All Jobs---------------------------- */
+.jobs-card {
+    background-color: white;
+    display: flex;
+    border: 1px solid #3DB14B;
+    border-radius: 5px;
+    padding: 20px 0;
+}
+
+.cmp-image,
+.company-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cmp-img {
+    width: 100%;
+    height: 90px;
+}
+
+.jobs-card p {
+    margin: 0;
+}
+
+.view-job-section {
+    min-height: 500px;
+}
+
+.job-data h5 {
+    color: #3DB14B;
+}
+
+.job-detail {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.job-detail i {
+    margin-right: 10px;
+    color: #3DB14B;
+}
+
+.company-img {
+    width: 120px;
+    height: 75px;
+}
+
+.job-info {
+    padding: 5px 20px;
+    border: 2px solid #3DB14B;
+    border-radius: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+.apply-btn:hover,
+.view-btn:hover {
+    background-color: #246c2c;
+}
+
+.apply-btn,
+.view-btn {
+    background-color: #3DB14B;
+    border: none;
+    margin-right: 10px;
+    border-radius: 5px;
+    padding: 6px 20px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* --------------------------------------------About & Contact-------------------------------------------- */
+.about-section,
+.contact-section {
+    height: 500px;
+}
+
+.contact-form {
+    padding: 30px 0;
+}
+
+.about-image,
+.conatct-image {
+    width: 500px;
+    height: 340px;
+    border-radius: 5px;
+}
+
+.about-content,
+.contact-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.about-para {
+    /* overflow-x: auto;
+    white-space: pre-wrap; */
+}
